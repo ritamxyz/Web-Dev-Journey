@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01-HTML — Fundamentals to Implementations | Ritam Das</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_960_720.png">
+</head>
+
+<body>
+    <!-- Mobile Navigation Backdrop Overlay -->
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="site-header" id="top">
+        <div class="header-container">
+            <a href="#top" class="brand">
+                <span class="brand-badge">01</span>
+                <span class="brand-text">HTML <span class="brand-muted">/ Repository Hub</span></span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+                <div class="mobile-nav-header">
+                    <span class="mobile-nav-title">Menu Navigation</span>
+                    <button class="mobile-close-btn" id="mobile-nav-close" aria-label="Close menu">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#overview" class="nav-link">Overview</a></li>
+                    <li><a href="#mini-projects" class="nav-link">Mini-Projects</a></li>
+                    <li><a href="#documents" class="nav-link">29 Documents</a></li>
+                    <li><a href="#notes-section" class="nav-link">HTML Notes</a></li>
+                    <li><a href="#structure" class="nav-link">Structure</a></li>
+                </ul>
+                <div class="mobile-nav-actions">
+                    <a href="./HTML-Notes.pdf" download="HTML-Notes.pdf" class="btn btn-sm btn-emerald pdf-download-btn">
+                        <i class="fa-solid fa-file-pdf"></i> Download Notes (PDF)
+                    </a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <a href="./HTML-Notes.pdf" download="HTML-Notes.pdf" class="btn btn-sm btn-emerald desktop-only pdf-download-btn">
+                    <i class="fa-solid fa-file-pdf"></i> Download Notes (PDF)
+                </a>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="main-nav">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="overview" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Milestone Completed • Progressed to 02-CSS</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        HTML Foundations to <span class="gradient-text">Practical Implementations</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        A structured archive documenting my HTML learning journey: starting from core lecture exercises to comprehensive data tables, complex input forms, semantic layouts, and 3 full-scale mini-projects.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#mini-projects" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> Explore 3 Mini-Projects
+                        </a>
+                        <a href="#documents" class="btn btn-secondary">
+                            <i class="fa-solid fa-code"></i> Browse 29 Webpages
+                        </a>
+                        <a href="./HTML-Notes.pdf" download="HTML-Notes.pdf" class="btn btn-emerald pdf-download-btn" id="hero-download-btn">
+                            <i class="fa-solid fa-file-pdf"></i> Download HTML Notes (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Metrics Strip -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-file-code"></i></div>
+                        <div class="metric-data">
+                            <span class="metric-number">29</span>
+                            <span class="metric-label">Total HTML Documents</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="metric-data">
+                            <span class="metric-number">10</span>
+                            <span class="metric-label">Course Practice Labs</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <div class="metric-data">
+                            <span class="metric-number">16</span>
+                            <span class="metric-label">Independent Webpages</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="metric-data">
+                            <span class="metric-number">03</span>
+                            <span class="metric-label">Complete Mini-Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Final Mini-Projects Section -->
+        <section id="mini-projects" class="content-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-kicker">🚀 Production Builds</span>
+                    <h2 class="section-heading">05. Final Mini-Projects</h2>
+                    <p class="section-subtext">Three complete web applications synthesizing information architecture, semantic regions, complex data tables, and multi-step forms.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 01: MediCare Plus -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <div class="project-identity">
+                                <span class="project-id-tag">01</span>
+                                <div>
+                                    <h3 class="project-title">MediCare Plus</h3>
+                                    <span class="project-subtitle">Patient Care &amp; Appointment Portal</span>
+                                </div>
+                            </div>
+                            <span class="theme-pill pill-medicare"><i class="fa-solid fa-heart-pulse"></i> Healthcare</span>
+                        </div>
+
+                        <p class="project-overview">
+                            Comprehensive healthcare portal featuring hospital statistics, multi-specialty department listings, doctor availability timetables, consultation fee schedules, diagnostic service guides, and a multi-step appointment booking form with live request outputs.
+                        </p>
+
+                        <div class="project-specs">
+                            <div class="spec-block">
+                                <span class="spec-label">Key Implementations</span>
+                                <ul class="spec-list">
+                                    <li>Multi-fieldset appointment booking form with native validation</li>
+                                    <li>Interactive <code>&lt;datalist&gt;</code> for doctor recommendations</li>
+                                    <li>Tabular consultation fees &amp; weekday availability matrices</li>
+                                    <li>Accessible <code>&lt;details&gt;</code> &amp; <code>&lt;summary&gt;</code> accordion FAQ section</li>
+                                </ul>
+                            </div>
+                            <div class="spec-block">
+                                <span class="spec-label">HTML Concepts Explored</span>
+                                <div class="badge-row">
+                                    <span class="badge">&lt;table&gt;</span>
+                                    <span class="badge">&lt;fieldset&gt;</span>
+                                    <span class="badge">&lt;datalist&gt;</span>
+                                    <span class="badge">&lt;meter&gt;</span>
+                                    <span class="badge">&lt;output&gt;</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card-actions">
+                            <a href="./05-Final-Mini-Projects/01-MediCare-Plus.html" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Webpage
+                            </a>
+                            <a href="https://html-ritamxyz.netlify.app/05-Final-Mini-Projects/01-MediCare-Plus.html" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                <i class="fa-solid fa-globe"></i> Live Preview
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 02: TechFest 2026 -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <div class="project-identity">
+                                <span class="project-id-tag">02</span>
+                                <div>
+                                    <h3 class="project-title">TechFest 2026</h3>
+                                    <span class="project-subtitle">Annual University Technology Festival</span>
+                                </div>
+                            </div>
+                            <span class="theme-pill pill-techfest"><i class="fa-solid fa-graduation-cap"></i> Event Portal</span>
+                        </div>
+
+                        <p class="project-overview">
+                            Event information portal for an annual university tech fest. Features key event highlights, speaker dossiers, day-long schedule tables, competition category tracks, student project showcase with video demonstrations, and student registration forms.
+                        </p>
+
+                        <div class="project-specs">
+                            <div class="spec-block">
+                                <span class="spec-label">Key Implementations</span>
+                                <ul class="spec-list">
+                                    <li>Chronological event timetable with timing &amp; venue details</li>
+                                    <li>Embedded <code>&lt;video controls&gt;</code> project demonstration</li>
+                                    <li>Student showcase articles featuring figure &amp; caption cards</li>
+                                    <li>Multi-select checkbox form for technical competition tracks</li>
+                                </ul>
+                            </div>
+                            <div class="spec-block">
+                                <span class="spec-label">HTML Concepts Explored</span>
+                                <div class="badge-row">
+                                    <span class="badge">&lt;video&gt;</span>
+                                    <span class="badge">&lt;article&gt;</span>
+                                    <span class="badge">&lt;figure&gt;</span>
+                                    <span class="badge">&lt;time&gt;</span>
+                                    <span class="badge">&lt;table&gt;</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card-actions">
+                            <a href="./05-Final-Mini-Projects/02-TechFest.html" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Webpage
+                            </a>
+                            <a href="https://html-ritamxyz.netlify.app/05-Final-Mini-Projects/02-TechFest.html" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                <i class="fa-solid fa-globe"></i> Live Preview
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 03: DevConnect 2026 -->
+                    <article class="project-card">
+                        <div class="project-card-header">
+                            <div class="project-identity">
+                                <span class="project-id-tag">03</span>
+                                <div>
+                                    <h3 class="project-title">DevConnect 2026</h3>
+                                    <span class="project-subtitle">Developer Conference Platform</span>
+                                </div>
+                            </div>
+                            <span class="theme-pill pill-devconnect"><i class="fa-solid fa-terminal"></i> Conference</span>
+                        </div>
+
+                        <p class="project-overview">
+                            Large-scale developer conference website covering 6 technical tracks, multi-speaker profiles, a 2-day chronological conference agenda, venue transit guides, expandable FAQ, code of conduct policies, and an 8-fieldset delegate registration form.
+                        </p>
+
+                        <div class="project-specs">
+                            <div class="spec-block">
+                                <span class="spec-label">Key Implementations</span>
+                                <ul class="spec-list">
+                                    <li>Comprehensive 2-day chronological timeline structure</li>
+                                    <li>In-depth 8-section fieldset conference registration form</li>
+                                    <li>Granular venue transit accessibility &amp; accommodation guide</li>
+                                    <li>Extensive semantic nesting with anchor shortcuts</li>
+                                </ul>
+                            </div>
+                            <div class="spec-block">
+                                <span class="spec-label">HTML Concepts Explored</span>
+                                <div class="badge-row">
+                                    <span class="badge">&lt;nav&gt;</span>
+                                    <span class="badge">&lt;section&gt;</span>
+                                    <span class="badge">&lt;address&gt;</span>
+                                    <span class="badge">&lt;details&gt;</span>
+                                    <span class="badge">&lt;fieldset&gt;</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card-actions">
+                            <a href="./05-Final-Mini-Projects/03-DevConnect.html" class="btn btn-sm btn-primary">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Webpage
+                            </a>
+                            <a href="https://html-ritamxyz.netlify.app/05-Final-Mini-Projects/03-DevConnect.html" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+                                <i class="fa-solid fa-globe"></i> Live Preview
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Directory & Practices Hub -->
+        <section id="documents" class="content-section section-dimmed">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-kicker">📚 Complete Catalog</span>
+                    <h2 class="section-heading">29 Practical HTML Documents</h2>
+                    <p class="section-subtext">Filter and search across course practices, foundational experiments, tables, form portals, semantic layouts, and mini-projects.</p>
+                </div>
+
+                <!-- Category Progression Matrix -->
+                <div class="table-container">
+                    <div class="table-header">
+                        <div class="table-header-title">
+                            <i class="fa-solid fa-table-list"></i>
+                            <span>Curriculum Progression Matrix</span>
+                        </div>
+                        <span class="table-header-sub">00-Course-Practices → 05-Final-Mini-Projects</span>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="matrix-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Section</th>
+                                    <th scope="col">Category</th>
+                                    <th scope="col">Core Concepts &amp; Implementations Covered</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="code-pill">00</span></td>
+                                    <td>Course Practices (10 Labs)</td>
+                                    <td>Document skeleton, lists, Daku Mangal Singh semantic profile, sub/sup math, entities, food menu tables, GET redirection, and feedback fieldsets.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="code-pill">01</span></td>
+                                    <td>Basics of HTML (5 Pages)</td>
+                                    <td>Original Six Avengers dossier, fruit nutrition guide, single-page resume, 25 algebraic/log formulas, and Alipore weather observation report.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="code-pill">02</span></td>
+                                    <td>Tables in HTML (4 Pages)</td>
+                                    <td>Student records with grouped headings, B.Tech 1st semester routine with recess columns, retail GST invoice, and official NTA JEE Main scorecard.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="code-pill">03</span></td>
+                                    <td>Forms in HTML (4 Pages)</td>
+                                    <td>Multi-engine search portal (Google, YouTube, GitHub, MDN), college admission form, software engineering internship form, and project evaluation form.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="code-pill">04</span></td>
+                                    <td>Semantic HTML (3 Pages)</td>
+                                    <td>Multi-article Tech Blog, CS Algorithms &amp; Complexity Knowledge Base (Big-O analysis &amp; C++ code blocks), and LearnHub student dashboard.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="code-pill">05</span></td>
+                                    <td>Final Mini-Projects (3 Projects)</td>
+                                    <td>MediCare Plus healthcare portal, TechFest 2026 university event website, and DevConnect 2026 developer conference platform.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Interactive Filters & Search -->
+                <div class="filter-toolbar">
+                    <div class="filter-chips-scroll" role="tablist" aria-label="HTML Categories">
+                        <button class="chip active" data-filter="all">All (29)</button>
+                        <button class="chip" data-filter="course-practices">Course Practices (10)</button>
+                        <button class="chip" data-filter="basics">Basics of HTML (5)</button>
+                        <button class="chip" data-filter="tables">Tables (4)</button>
+                        <button class="chip" data-filter="forms">Forms (4)</button>
+                        <button class="chip" data-filter="semantic">Semantic HTML (3)</button>
+                        <button class="chip" data-filter="projects">Mini-Projects (3)</button>
+                    </div>
+
+                    <div class="search-input-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="doc-search" placeholder="Search by name, element, category..." aria-label="Search documents">
+                    </div>
+                </div>
+
+                <div class="results-meta">
+                    <span id="results-count">Showing 29 documents</span>
+                </div>
+
+                <!-- Dynamic Grid for HTML Documents (Rendered by app.js) -->
+                <div class="practices-card-grid" id="documents-grid"></div>
+            </div>
+        </section>
+
+        <!-- 03. HTML Notes Section & Dedicated PDF Download -->
+        <section id="notes-section" class="content-section">
+            <div class="container">
+                <div class="notes-feature-card">
+                    <div class="notes-feature-content">
+                        <span class="section-kicker">📝 Learning Reference</span>
+                        <h2 class="notes-feature-heading">HTML Reference Notes (PDF)</h2>
+                        <p class="notes-feature-text">
+                            A supplementary reference document accompanying my coursework and independent projects. Covers document skeleton anatomy, semantic tag hierarchies, table spanning mechanics (rowspan/colspan), form input validation attributes, and character entity encoding.
+                        </p>
+
+                        <div class="notes-btn-group">
+                            <a href="./HTML-Notes.pdf" download="HTML-Notes.pdf" class="btn btn-emerald pdf-download-btn" id="download-notes-main-btn">
+                                <i class="fa-solid fa-file-pdf"></i> Download Notes (PDF)
+                            </a>
+                            <a href="./HTML-Notes.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open PDF in Tab
+                            </a>
+                            <a href="./README.md" class="btn btn-ghost">
+                                <i class="fa-brands fa-markdown"></i> Read README.md
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- PDF Document Preview Card -->
+                    <div class="notes-feature-preview">
+                        <div class="pdf-document-card">
+                            <div class="pdf-card-badge"><i class="fa-solid fa-file-pdf"></i> PDF DOCUMENT</div>
+                            <div class="pdf-card-title">HTML Fundamentals &amp; Semantics</div>
+                            <div class="pdf-card-desc">Synthesized lecture notes, element syntax, tag references, and structural rules.</div>
+                            <ul class="pdf-card-topics">
+                                <li><i class="fa-solid fa-check"></i> Document Structure &amp; Text Semantics</li>
+                                <li><i class="fa-solid fa-check"></i> Complex Table Layouts (rowspan &amp; colspan)</li>
+                                <li><i class="fa-solid fa-check"></i> Form Controls, Validation &amp; Encodings</li>
+                                <li><i class="fa-solid fa-check"></i> Semantic Landmarks (&lt;header&gt;, &lt;main&gt;, &lt;footer&gt;)</li>
+                                <li><i class="fa-solid fa-check"></i> Media Embedding (&lt;figure&gt;, &lt;video&gt;, &lt;audio&gt;)</li>
+                            </ul>
+                            <div class="pdf-card-footer">
+                                <span class="pdf-file-tag"><i class="fa-solid fa-folder"></i> 01-HTML/HTML-Notes.pdf</span>
+                                <a href="./HTML-Notes.pdf" download="HTML-Notes.pdf" class="pdf-quick-link pdf-download-btn">
+                                    <i class="fa-solid fa-download"></i> Get File
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Repository Structure Section -->
+        <section id="structure" class="content-section section-dimmed">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-kicker">📁 File Architecture</span>
+                    <h2 class="section-heading">Repository Directory Structure</h2>
+                    <p class="section-subtext">Clear separation across practice exercises, topic modules, project builds, and shared media assets.</p>
+                </div>
+
+                <div class="structure-split-grid">
+                    <div class="structure-panel">
+                        <div class="panel-top-row">
+                            <span class="panel-title-text"><i class="fa-solid fa-folder-tree"></i> 01-HTML Directory Tree</span>
+                            <button class="copy-tree-action" id="copy-tree-btn" aria-label="Copy tree structure">
+                                <i class="fa-regular fa-copy"></i> <span id="copy-tree-label">Copy Tree</span>
+                            </button>
+                        </div>
+                        <pre class="tree-code-block" id="repo-tree-code"><code>01-HTML/
+│
+├── 00-Course-Practices/    (10 practice question HTML files)
+├── 01-Basics-of-HTML/      (5 foundational topic HTML files)
+├── 02-Table-in-HTML/       (4 structured table HTML files)
+├── 03-Forms-in-HTML/       (4 user input &amp; search portal files)
+├── 04-Semantic-HTML/       (3 semantic layout &amp; dashboard files)
+├── 05-Final-Mini-Projects/ (3 complete web portal files)
+├── Attachments/            (Images, demo videos &amp; supporting media)
+│
+├── HTML-Notes.pdf          (Course Reference Notes PDF)
+├── README.md               (Repository Documentation)
+├── index.html              (Repository Showcase Hub)
+├── style.css
+└── app.js</code></pre>
+                    </div>
+
+                    <div class="tech-side-panel">
+                        <div class="tech-panel-card">
+                            <h3 class="tech-card-heading"><i class="fa-solid fa-layer-group"></i> Technologies &amp; Standards</h3>
+                            <ul class="tech-list">
+                                <li>
+                                    <div class="tech-icon-wrap html-icon"><i class="fa-brands fa-html5"></i></div>
+                                    <div>
+                                        <strong>HTML5 Standards</strong>
+                                        <p>Strict semantic nesting, accessible landmarks, form validation, and native tables.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="tech-icon-wrap css-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                                    <div>
+                                        <strong>CSS3 Design System</strong>
+                                        <p>High-contrast dark theme, custom properties, responsive grids, and drawer transitions.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="tech-icon-wrap js-icon"><i class="fa-brands fa-js"></i></div>
+                                    <div>
+                                        <strong>JavaScript Helpers</strong>
+                                        <p>Client-side catalog filtering, search query matching, and mobile navigation drawer.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="workflow-card">
+                            <h3 class="tech-card-heading"><i class="fa-solid fa-arrows-spin"></i> 3-Tier Learning Methodology</h3>
+                            <div class="workflow-steps">
+                                <div class="step-item"><span>1</span> <strong>Understand Elements:</strong> Completed 10 lecture practice labs.</div>
+                                <div class="step-item"><span>2</span> <strong>Explore Beyond:</strong> Built 16 independent pages with real data.</div>
+                                <div class="step-item"><span>3</span> <strong>Combine &amp; Deliver:</strong> Developed 3 complete multi-page projects.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand-info">
+                <div class="brand">
+                    <span class="brand-badge">01</span>
+                    <span class="brand-text">HTML <span class="brand-muted">/ Repository Hub</span></span>
+                </div>
+                <p class="footer-tagline">Web Development Journey • Built by Ritam Das</p>
+            </div>
+            <div class="footer-meta-info">
+                <span class="roadmap-badge">
+                    <i class="fa-solid fa-forward"></i> Next Step: 02-CSS (Styling, Layouts &amp; Responsive Design)
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Downloads & Clipboard -->
+    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
