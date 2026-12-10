@@ -1,1 +1,1 @@
-###This is my JavaScript Folder
+## Currently building my programming foundation in JavaScript
